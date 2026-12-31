@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "SynRBH: synteny-supported reciprocal best hits for ortholog identification between two genomes"
+version: 1.0.0
+date-released: 2026-12-31
+license: MIT
+authors:
+  - family-names: Dubey
+    given-names: Himanshu
+    affiliation: CSB-ISBR
+keywords:
+  - reciprocal best hits
+  - orthologs
+  - comparative genomics
+  - synteny

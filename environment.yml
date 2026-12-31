@@ -1,0 +1,8 @@
+name: synrbh
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python>=3.8
+  - diamond>=2.1
+  - blast>=2.12
