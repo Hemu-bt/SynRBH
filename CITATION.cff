@@ -4,11 +4,11 @@ type: software
 title: "SynRBH: synteny-supported reciprocal best hits for ortholog identification between two genomes"
 version: 1.0.0
 date-released: 2026-12-31
-license: MIT
+
 authors:
   - family-names: Dubey
     given-names: Himanshu
-    affiliation: CSB-ISBR
+    affiliation: CSB-Institute for Seri Biotechnological Research, Bengaluru
 keywords:
   - reciprocal best hits
   - orthologs
