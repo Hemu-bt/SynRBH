@@ -92,7 +92,6 @@ These apply only to a genome without annotation:
 
 ## Limitations
 
-- Tested only on simulated genomes, not real data.
 - Compares two genomes at a time.
 - Builds no gene trees, so paralogs left by gene loss can look like orthologs.
 - Not suited to assemblies of the same species or unsplit polyploids, where ties are common.
