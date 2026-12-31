@@ -108,7 +108,3 @@ If you use this script, please cite:
 > Dubey, H. (2026). SynRBH: synteny-supported reciprocal best hits for ortholog identification between two genomes (version 1.0.0). CSB-ISBR.
 
 Please also cite the search program you used (DIAMOND or BLAST+).
-
-## License
-
-MIT. See [LICENSE](LICENSE).
